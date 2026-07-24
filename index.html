@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laureen & Michael - Wedding 2027</title>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -14,14 +14,14 @@
            COLOR PALETTE & DESIGN TOKENS
            ========================================== */
         :root {
-            --primary-green: #243e36;    /* Darker, richer forest green */
+            --primary-green: #243e36;
             --primary-hover: #1b2e28;
-            --accent-gold: #c2a378;      /* Elegant warm gold */
-            --bg-light: #fbfaf8;         /* Softer off-white canvas */
-            --bg-card: #ffffff;          
-            --text-dark: #2c2c2c;        
-            --text-muted: #666666;       
-            --border-color: #e8e4de;     
+            --accent-gold: #c2a378;
+            --bg-light: #fbfaf8;
+            --bg-card: #ffffff;
+            --text-dark: #2c2c2c;
+            --text-muted: #666666;
+            --border-color: #e8e4de;
             --max-width: 1300px;
             --font-display: 'Cinzel', serif;
             --font-sans: 'Inter', sans-serif;
@@ -32,7 +32,7 @@
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
-        
+
         body {
             font-family: var(--font-sans);
             background-color: var(--bg-light);
@@ -54,7 +54,7 @@
         section { border-bottom: 1px solid var(--border-color); scroll-margin-top: 85px; }
 
         section.container {
-            padding: 7rem 2rem; /* 7rem top/bottom, 2rem left/right */
+            padding: 7rem 2rem;
         }
         .section-title {
             text-align: center;
@@ -88,7 +88,7 @@
         .nav-container { display: flex; justify-content: space-between; align-items: center; height: 75px; }
         .nav-logo { font-size: 1.4rem; color: var(--primary-green); font-weight: 600; letter-spacing: 0.1em; }
         .nav-links { display: flex; list-style: none; gap: 2.5rem; }
-        
+
         .nav-links a {
             font-size: 0.85rem;
             font-weight: 600;
@@ -108,12 +108,11 @@
             justify-content: center;
             text-align: center;
             position: relative;
-            background-color: #333; 
-            /* Add Yosemite image here */
+            background-color: #333;
             background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('yosemite.jpg');
             background-size: cover;
             background-position: center;
-            background-attachment: fixed; /* Faux parallax effect */
+            background-attachment: fixed;
             color: #ffffff;
             border-bottom: none;
         }
@@ -153,10 +152,10 @@
             transition: var(--transition);
         }
         .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-        
+
         .card h3 { font-size: 1.4rem; color: var(--primary-green); margin-bottom: 1rem; }
         .time { font-weight: 600; color: var(--accent-gold); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.5rem; }
-        
+
         .logistics-card h3 { border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1.5rem; }
         .logistics-card ul { list-style: none; }
         .logistics-card li { margin-bottom: 1.2rem; }
@@ -335,7 +334,7 @@
     <section id="schedule" class="container">
         <h2 class="section-title">The Day Of</h2>
         <div class="schedule-grid">
-            <div class="card text-center">
+            <div class="card text-center" style="border: 2px solid var(--accent-gold);">
                 <h3>The Ceremony</h3>
                 <div class="time">9:00 AM — 11:00 AM</div>
                 <p><strong>Glacier Point Amphitheater</strong></p>
@@ -347,12 +346,12 @@
                 <p><strong>Yosemite Falls</strong></p>
                 <p style="color: var(--text-muted); margin-top: 0.75rem;">        After the ceremony, we invite you to enjoy Yosemite at your own pace. The drive from Glacier Point takes about an hour, and we’ll be spending the afternoon around Yosemite Falls. Feel free to explore, take photos, relax, and celebrate the day with us in one of the most beautiful places on earth.</p>
             </div>
-            <div class="card text-center">
-                <h3>The Gathering</h3>
-                <div class="time">3:00 PM — 5:00 PM</div>
-                <p><strong>El Capitan Picnic Area</strong></p>
-                <p style="color: var(--text-muted); margin-top: 0.75rem;">We invite you to bring your favorite picnic dishes to share. Please be mindful of gluten-containing items. Guests are welcome to bring them, but we kindly ask that everyone be considerate of those with celiac disease and take care to avoid cross-contamination where possible.</p>
-            </div>
+        </div>
+
+        <div style="margin-top: 3.5rem; text-align: center; padding: 2rem 1rem; border-top: 1px dashed var(--border-color);">
+            <h4 style="color: var(--text-dark); font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Optional Evening Gathering</h4>
+            <div class="time" style="margin-bottom: 1rem;">3:00 PM — 5:00 PM | El Capitan Picnic Area</div>
+            <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto;">For those who wish to extend their time in the park, we'll be having a casual, open-invitation picnic. There is absolutely no pressure to attend if you prefer to head back and relax! If you do stop by, feel free to bring your favorite picnic dish to share (please be mindful of cross-contamination for our celiac guests).</p>
         </div>
     </section>
 
@@ -376,8 +375,8 @@
                     </div>
                 </div>
                 <div class="form-group">
-                    <label for="guest-notes">Notes, Comments, Preferences</label>
-                    <textarea id="guest-notes" name="notes" class="form-control" rows="3" placeholder="Let us know if you have any allergies or questions..."></textarea>
+                    <label for="guest-notes">Notes, Comments, Preferences (Let us know if you'd be interested in a hotel room block!)</label>
+                    <textarea id="guest-notes" name="notes" class="form-control" rows="3" placeholder="Let us know if you have any allergies, questions, or would want to chip in on a discounted hotel block in Oakhurst..."></textarea>
                 </div>
                 <button type="submit" class="btn-submit" id="submit-button">Submit Response</button>
                 <div id="form-alert" class="form-status"></div>
@@ -400,9 +399,10 @@
             <div class="card logistics-card">
                 <h3>🏨 Lodging</h3>
                 <ul>
+                    <li><strong>Oakhurst (Potential Room Block):</strong> <span>We are considering setting up a discounted group block at the Best Western or a similar hotel in Oakhurst. Since guests would cover their own rooms, please let us know in your RSVP if you'd be interested so we can gauge numbers!</span></li>
+                    <li><strong>Mariposa:</strong> <span>Another excellent town outside the park with scalable, economic hotel and cabin options.</span></li>
                     <li><strong>Inside the Park:</strong> <span>The Ahwahnee, Yosemite Valley Lodge, or Wawona Hotel. Higher cost, but less commute. Book early.</span></li>
-                    <li><strong>Outside the Park (Mariposa):</strong> <span>The sweet spot for economic hotels and cabins. Scalable options.</span></li>
-                    <li><strong>Transit Latencies:</strong><br>• Mariposa to Glacier Point: ~1 hr 20 min<br>• Mariposa to El Capitan Picnic: ~1 hr</li>
+                    <li><strong>Transit Latencies:</strong><br>• Oakhurst/Mariposa to Glacier Point: ~1.5 hrs<br>• Mariposa to El Capitan Picnic: ~1 hr</li>
                 </ul>
             </div>
             <div class="card logistics-card">
@@ -530,29 +530,24 @@
             const form = document.getElementById('wedding-rsvp-form');
             const alertBox = document.getElementById('form-alert');
             const submitBtn = document.getElementById('submit-button');
-            
-            // =========================================================================
-            // INSERT YOUR GOOGLE APPS SCRIPT WEB APP URL HERE:
-            // =========================================================================
-            const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzoBnu4bWlUjAOuszRfJuQHnQgMygtVJQhItXPZXLAqkKCqvmYaxgPupCh67ZdXLOoa/exec"; 
+
+            const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzoBnu4bWlUjAOuszRfJuQHnQgMygtVJQhItXPZXLAqkKCqvmYaxgPupCh67ZdXLOoa/exec";
 
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
-                
-                // UI Loading State
+
                 const originalBtnText = submitBtn.innerText;
                 submitBtn.innerText = "Transmitting RSVP...";
                 submitBtn.disabled = true;
                 alertBox.style.display = "none";
-                
-                // Fetch uses FormData to emulate a standard URL-encoded form submission
+
                 fetch(GOOGLE_SCRIPT_URL, {
                     method: 'POST',
                     body: new FormData(form)
                 })
                 .then(response => {
                     if (!response.ok) throw new Error("Network response was not ok");
-                    
+
                     alertBox.className = "form-status success";
                     alertBox.innerText = "RSVP successfully secured. We look forward to seeing you!";
                     form.reset();
